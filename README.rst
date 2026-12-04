@@ -14,35 +14,63 @@ Open Archiefbeheer
 
 |build-status| |code-quality| |ruff| |coverage| |python-versions| |docker| |docs|
 
-Create, manage and execute destruction lists, for use with "Zaakgericht
-werken" (case-oriented working).
+Creëer, beheer en voer vernietingslijsten uit middels zaak- en informatiegericht werken (`English version`_).
 
 Developed by `Maykin B.V.`_.
 
 
-Introduction
-============
+Introductie
+===========
 
-Record management is the practice of destroying data-records that have met their
-end-of-life time. "Zaakgericht werken" prescribes the archiving terms for cases
-that have been brought to an end.
+Met Open Archiefbeheer heb je regie op je gegevenslaag en kan je alle gegevens in aangesloten registraties vernietigen volgens de wettelijke termijnen. Geheel in lijn met Common Ground-principes.
 
-The Open-archiefbeheer (OAB) provides functionality for record
-managers to schedule destruction of cases according to the archiving parameters.
-It implements a multi-step, multi-role accordance process.
+Open Archiefbeheer stelt je in staat om:
 
-Attention is paid to the user experience of the staff using the app, with
-notifications to inform you of pending work-load, full audit logging and
-traceability of user and system actions.
+* Vernietigslijsten op te stellen
+* Vernietigslijsten te beoordelen en specifiek zaken uit te zonderen
+* Diverse rollen en mede-beoordelaars aan te wijzen
+* Vier-ogen principe toe te passen met verkorte procedure mogelijkheid per zaaktype
+* Vernietiging daadwerkelijk uit te voeren
+* Volledige audit-geschiedenis in te zien
+* Uit te breiden naar meerdere registraties middels plugins
+* Verklaring van vernietiging aan te maken en op te slaan als nieuwe zaak
 
-References
-==========
-
-- `Documentation <https://open-archiefbeheer.readthedocs.io/>`_
-- `Source <https://github.com/maykinmedia/open-archiefbeheer>`_
+Dit alles middels een intuitive gebruikerservaring en uitgedacht proces dat voldoet aan wet- en regelgeving, samen met diverse record managers en archivarissen.
 
 
-.. _Maykin B.V.: https://www.maykin.nl
+Duurzaam beheer
+===============
+
+Deze software is open source en vrij te gebruiken binnen de voorwaarden van de EUPL. Veilig en betrouwbaar productiegebruik vraagt echter om structureel beheer, waaronder beveiligingsupdates, dependency- en releasebeheer, kwaliteitsbewaking en het verwerken van kwetsbaarheden. Ook het onderhouden van publieke functies rondom het open source product vraagt om structurele inzet.
+
+**Publieke code vraagt om publieke verantwoordelijkheid.**
+
+De `Stakeholders`_ verwachten van publieke organisaties, die deze software in productie gebruiken, een financiele bijdrage aan de gezamenlijke instandhouding.
+
+Lees meer over de beheerorganisatie, bijdragen en verantwoordelijkheden in `PROJECT_GOVERNANCE.md`_.
+
+
+Links
+=====
+
+* `Documentatie <https://open-archiefbeheer.readthedocs.io/>`_
+* `Docker image <https://hub.docker.com/r/maykinmedia/open-archiefbeheer>`_
+* `Issues <https://github.com/maykinmedia/open-archiefbeheer/issues>`_
+* `Code <https://github.com/maykinmedia/open-archiefbeheer>`_
+
+
+Licentie
+========
+
+Copyright © de `Stakeholders`_, 2026
+
+Licensed under the `EUPL`_.
+
+.. _`English version`: README.EN.rst
+.. _`Maykin B.V.`: https://www.maykin.nl
+.. _`Stakeholders`: STAKEHOLDERS.md
+.. _`PROJECT_GOVERNANCE.md`: PROJECT_GOVERNANCE.md
+.. _`EUPL`: LICENSE.md
 
 .. |build-status| image:: https://github.com/maykinmedia/open-archiefbeheer/actions/workflows/ci.yml/badge.svg
     :alt: Build status
