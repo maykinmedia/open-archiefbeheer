@@ -37,19 +37,18 @@ export function DestructionListAuditLogHistory({
       type: "string",
       width: "250px",
       valueTransform: (rd) =>
-        overflowRowData("gewijzigdDoorOverflowButton", rd["Gewijzigd door"]),
+        overflowRowData("Gewijzigd door", rd["Gewijzigd door"]),
     },
     {
       name: "Rol",
       type: "string",
       width: "250px",
-      valueTransform: (rd) => overflowRowData("rolOverflowButton", rd.Rol),
+      valueTransform: (rd) => overflowRowData("Rol", rd.Rol),
     },
     {
       name: "Wijziging",
       type: "string",
-      valueTransform: (rd) =>
-        overflowRowData("wijzigingOverflowButton", rd.Wijziging),
+      valueTransform: (rd) => overflowRowData("Wijziging", rd.Wijziging),
     },
   ];
 
